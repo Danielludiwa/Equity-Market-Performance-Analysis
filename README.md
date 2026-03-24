@@ -7,8 +7,6 @@ I imported the processed Excel into a SQL enviroment to perform relational joins
 
 Tableau:
 I developed an interactive dashboard to visualize market performance and volatility trends. Trend analysis was used to track the average montly closing prices and stock returns to identify seasonal momentum. I utilized the area charts to visualise the average daily price range, providing insight into market stability. I further used a comparative bar chart analysis of trading volume accross the selected firms. 
-### Dashboard Preview
-![Equity market performance analysis](dashboard.png)
 
 ### Link to the tableau dashboard:
 https://public.tableau.com/app/profile/daniel.ludiwa/viz/EquityMarketperformanceanalysis/Dashboard1?publish=yes 
